@@ -2,7 +2,7 @@ package com.practice.demo.playground.fundamentals.objects;
 
 public class MutabilityDemo {
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         // final prevents reassignment of this reference.
         final Account account = new Account(100);
         account.deposit(50);

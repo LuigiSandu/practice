@@ -2,7 +2,7 @@ package com.practice.demo.playground.fundamentals.objects;
 
 public class CopyDemo {
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         Customer original = new Customer("Maria", new Address("Bucharest"));
 
         // The shallow copy shares the mutable Address object.

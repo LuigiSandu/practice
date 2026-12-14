@@ -6,7 +6,7 @@ import java.math.RoundingMode;
 
 public class BigDecimalDemo {
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         System.out.println("double 0.1 + 0.2: " + (0.1 + 0.2));
 
         BigDecimal first = new BigDecimal("0.1");

@@ -18,7 +18,7 @@ public class ShadowingDemo {
         return balance;
     }
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         ShadowingDemo account = new ShadowingDemo(100);
         System.out.println("initial field balance: " + account.getBalance());
 

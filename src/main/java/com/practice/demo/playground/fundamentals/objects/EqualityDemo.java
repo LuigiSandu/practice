@@ -6,7 +6,7 @@ import java.util.Set;
 
 public class EqualityDemo {
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         Account a = new Account("RO123", 100);
         Account b = new Account("RO123", 500);
 

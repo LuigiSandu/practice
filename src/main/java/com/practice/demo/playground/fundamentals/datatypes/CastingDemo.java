@@ -2,7 +2,7 @@ package com.practice.demo.playground.fundamentals.datatypes;
 
 public class CastingDemo {
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         int count = 100;
         long widened = count;
         double decimal = widened;

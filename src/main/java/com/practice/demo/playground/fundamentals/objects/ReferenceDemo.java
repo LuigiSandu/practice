@@ -2,7 +2,7 @@ package com.practice.demo.playground.fundamentals.objects;
 
 public class ReferenceDemo {
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         // new creates a separate object on the heap.
         Account first = new Account(100);
         Account independent = new Account(100);

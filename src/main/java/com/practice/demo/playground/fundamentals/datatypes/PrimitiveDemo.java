@@ -2,7 +2,7 @@ package com.practice.demo.playground.fundamentals.datatypes;
 
 public class PrimitiveDemo {
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         byte small = Byte.MAX_VALUE;
         short medium = Short.MAX_VALUE;
         int whole = 1_000_000;

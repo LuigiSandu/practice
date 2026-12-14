@@ -2,7 +2,7 @@ package com.practice.demo.playground.fundamentals.objects;
 
 public class PassByValueDemo {
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         int primitive = 100;
         modifyPrimitive(primitive);
         // Primitive reassignment inside the method does not affect this variable.

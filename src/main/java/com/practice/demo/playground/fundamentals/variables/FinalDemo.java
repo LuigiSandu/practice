@@ -14,7 +14,7 @@ public class FinalDemo {
         this.accountNumber = accountNumber;
     }
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         final int retryCount = 2;
         System.out.println("final primitive: " + retryCount);
         // retryCount = 3; // Compilation error: a final variable cannot be reassigned

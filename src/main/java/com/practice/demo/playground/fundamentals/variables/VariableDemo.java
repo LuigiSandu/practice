@@ -11,7 +11,7 @@ public class VariableDemo {
         accountCount++;
     }
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         VariableDemo first = new VariableDemo(100);
         VariableDemo second = new VariableDemo(250);
 

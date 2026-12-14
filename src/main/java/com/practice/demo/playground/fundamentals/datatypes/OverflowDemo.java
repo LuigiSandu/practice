@@ -2,7 +2,7 @@ package com.practice.demo.playground.fundamentals.datatypes;
 
 public class OverflowDemo {
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         int max = Integer.MAX_VALUE;
         int wrapped = max + 1;
         System.out.println("Integer.MAX_VALUE + 1 wraps to: " + wrapped);

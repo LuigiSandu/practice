@@ -4,7 +4,7 @@ import java.util.Objects;
 
 public class WrapperDemo {
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         Integer boxed = 10;
         int unboxed = boxed;
         System.out.println("autoboxed Integer: " + boxed);
